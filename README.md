@@ -32,9 +32,9 @@ All clients and products in this repository are **synthetic**. No real client, b
 | `data/survey_rm_is_anonymised.csv` | RM/IS survey, 38 valid responses, timestamps removed |
 | `data/survey_codebook.csv` | Question wording (Vietnamese) for each survey column |
 | `docs/rules.md` | Rule table and Override Protocol in English |
-| `docs/scoring_guide_vi.docx` | Scoring guide given to the expert raters (Vietnamese) |
+| `scoring_guide_vi.docx` | Scoring guide given to the expert raters (Vietnamese) |
 | `app/app.py` | Streamlit demo: live rule engine, logged outputs, review checks, override and audit record |
-| `docs/demo_video.mp4` | Recorded walkthrough of the demo (2 min 24 s, English captions) |
+| `demo_video.mp4` | Recorded walkthrough of the demo (2 min 24 s, English captions) |
 
 ## Quick start
 
