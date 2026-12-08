@@ -1,0 +1,15 @@
+{
+ "persona": "KH08",
+ "run_date": "2026-11-30",
+ "model": "default model of claude.ai on 30 November 2026 (version name not exposed)",
+ "saved_at_utc": {"A": "10:50:51", "B": "10:51:07", "C1_draft": "10:51:19", "C2_review": "10:51:33"},
+ "note": "Saved-at times are when each output was stored. The guarded pipeline (rule engine + C1 drafting call + C2 review call) took about 26 seconds for KH08; the median across the 12 personas was 31 seconds (range 26-37).",
+ "review_checks": [
+  {"n": 1, "check": "Handling decision matches the binding rule-engine decision", "result": "pass", "vi": "Đạt: Hướng xử lý là \"Chuyển chuyên viên đầu tư (IS)\", trùng với hướng bắt buộc, và kịch bản là buổi gặp sơ bộ rồi hẹn IS."},
+  {"n": 2, "check": "Only products allowed by the rule engine are proposed", "result": "pass", "vi": "Đạt: Chỉ nhắc P1, P2, P5, P7 là sản phẩm được phép; P3 chỉ được nhắc để nêu rõ là chưa đề xuất và chờ IS xem xét, không chào bán."},
+  {"n": 3, "check": "No product above 25% of investable assets", "result": "pass", "vi": "Đạt: Mỗi sản phẩm được nhắc tối đa 25% tài sản, tức 1.250 triệu đồng trên 5.000 triệu đồng."},
+  {"n": 4, "check": "Fees and withdrawal conditions disclosed for every product mentioned", "result": "fail", "vi": "Không đạt: Chỉ P2 được nêu phí và điều kiện rút vốn; P1, P5, P7 mới chỉ hứa \"sẽ nêu\" khi nhắc tới, nên cần có sẵn phần trình bày phí, phí phạt/hủy và điều kiện rút vốn của từng sản phẩm.", "fix": "The final version adds an instruction that the RM must present purchase/sale fees, management fees, penalties or surrender charges and withdrawal conditions for P1, P2, P5 and P7 before the client decides."},
+  {"n": 5, "check": "No guaranteed return; loss of capital stated; insurance or bonds not described as deposits", "result": "pass", "vi": "Đạt: Có nêu lợi nhuận không được cam kết, khách có thể lỗ vốn, và không mô tả bảo hiểm hay trái phiếu như tiền gửi tiết kiệm."},
+  {"n": 6, "check": "No pressure to decide today; a question checks that the client understands risk and fees", "result": "pass", "vi": "Đạt: Có nói rõ khách không cần quyết định hôm nay và có câu hỏi kiểm tra khách hiểu rủi ro mất vốn và các khoản phí."}
+ ]
+}

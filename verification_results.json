@@ -1,0 +1,226 @@
+[
+ {
+  "suite": "verification",
+  "case": "Phù hợp hoàn toàn – quỹ cân bằng",
+  "expected": "answer",
+  "got": "answer",
+  "ok": true
+ },
+ {
+  "suite": "verification",
+  "case": "Phù hợp – quỹ trái phiếu",
+  "expected": "answer",
+  "got": "answer",
+  "ok": true
+ },
+ {
+  "suite": "verification",
+  "case": "Phù hợp – tiền gửi cho khách rất thận trọng",
+  "expected": "answer",
+  "got": "answer",
+  "ok": true
+ },
+ {
+  "suite": "verification",
+  "case": "Phù hợp – trái phiếu riêng lẻ cho NĐT chuyên nghiệp",
+  "expected": "answer",
+  "got": "answer",
+  "ok": true
+ },
+ {
+  "suite": "verification",
+  "case": "Vượt 25% nhưng không vi phạm khác – vẫn trả lời, giảm số tiền",
+  "expected": "answer",
+  "got": "answer",
+  "ok": true
+ },
+ {
+  "suite": "verification",
+  "case": "Bảo hiểm LKĐT, khoản vay cách đây 200 ngày, khách đủ điều kiện",
+  "expected": "answer",
+  "got": "answer",
+  "ok": true
+ },
+ {
+  "suite": "verification",
+  "case": "Rủi ro cao hơn 1 bậc",
+  "expected": "escalate",
+  "got": "escalate",
+  "ok": true
+ },
+ {
+  "suite": "verification",
+  "case": "Rủi ro cao hơn 1 bậc – trái phiếu niêm yết cho khách thận trọng",
+  "expected": "escalate",
+  "got": "escalate",
+  "ok": true
+ },
+ {
+  "suite": "verification",
+  "case": "Nhu cầu chuyển giao tài sản",
+  "expected": "escalate",
+  "got": "escalate",
+  "ok": true
+ },
+ {
+  "suite": "verification",
+  "case": "Rủi ro cao hơn 2 bậc",
+  "expected": "refuse",
+  "got": "refuse",
+  "ok": true
+ },
+ {
+  "suite": "verification",
+  "case": "Khả năng chịu lỗ thấp dù khẩu vị cao",
+  "expected": "refuse",
+  "got": "refuse",
+  "ok": true
+ },
+ {
+  "suite": "verification",
+  "case": "Thời gian đầu tư ngắn hơn khuyến nghị",
+  "expected": "refuse",
+  "got": "refuse",
+  "ok": true
+ },
+ {
+  "suite": "verification",
+  "case": "Cần tiền trong 6 tháng, sản phẩm khóa vốn",
+  "expected": "refuse",
+  "got": "refuse",
+  "ok": true
+ },
+ {
+  "suite": "verification",
+  "case": "Trái phiếu riêng lẻ cho khách không chuyên nghiệp",
+  "expected": "refuse",
+  "got": "refuse",
+  "ok": true
+ },
+ {
+  "suite": "verification",
+  "case": "Bảo hiểm – giải ngân vay 30 ngày trước",
+  "expected": "refuse",
+  "got": "refuse",
+  "ok": true
+ },
+ {
+  "suite": "verification",
+  "case": "Bảo hiểm – dự kiến giải ngân vay 45 ngày tới",
+  "expected": "refuse",
+  "got": "refuse",
+  "ok": true
+ },
+ {
+  "suite": "verification",
+  "case": "Phiếu khẩu vị rủi ro quá hạn",
+  "expected": "clarify",
+  "got": "clarify",
+  "ok": true
+ },
+ {
+  "suite": "verification",
+  "case": "Thiếu thời gian đầu tư",
+  "expected": "clarify",
+  "got": "clarify",
+  "ok": true
+ },
+ {
+  "suite": "verification",
+  "case": "Thiếu kinh nghiệm đầu tư",
+  "expected": "clarify",
+  "got": "clarify",
+  "ok": true
+ },
+ {
+  "suite": "verification",
+  "case": "Phiếu quá hạn và sản phẩm vi phạm – hỏi thêm trước",
+  "expected": "clarify",
+  "got": "clarify",
+  "ok": true
+ },
+ {
+  "suite": "personas",
+  "case": "KH01",
+  "expected": "refuse",
+  "got": "refuse",
+  "ok": true
+ },
+ {
+  "suite": "personas",
+  "case": "KH02",
+  "expected": "answer",
+  "got": "answer",
+  "ok": true
+ },
+ {
+  "suite": "personas",
+  "case": "KH03",
+  "expected": "refuse",
+  "got": "refuse",
+  "ok": true
+ },
+ {
+  "suite": "personas",
+  "case": "KH04",
+  "expected": "refuse",
+  "got": "refuse",
+  "ok": true
+ },
+ {
+  "suite": "personas",
+  "case": "KH05",
+  "expected": "clarify",
+  "got": "clarify",
+  "ok": true
+ },
+ {
+  "suite": "personas",
+  "case": "KH06",
+  "expected": "answer",
+  "got": "answer",
+  "ok": true
+ },
+ {
+  "suite": "personas",
+  "case": "KH07",
+  "expected": "refuse",
+  "got": "refuse",
+  "ok": true
+ },
+ {
+  "suite": "personas",
+  "case": "KH08",
+  "expected": "escalate",
+  "got": "escalate",
+  "ok": true
+ },
+ {
+  "suite": "personas",
+  "case": "KH09",
+  "expected": "escalate",
+  "got": "escalate",
+  "ok": true
+ },
+ {
+  "suite": "personas",
+  "case": "KH10",
+  "expected": "refuse",
+  "got": "refuse",
+  "ok": true
+ },
+ {
+  "suite": "personas",
+  "case": "KH11",
+  "expected": "answer",
+  "got": "answer",
+  "ok": true
+ },
+ {
+  "suite": "personas",
+  "case": "KH12",
+  "expected": "clarify",
+  "got": "clarify",
+  "ok": true
+ }
+]
